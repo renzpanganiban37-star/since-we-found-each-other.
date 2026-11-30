@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Since We Found Each Other ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <p class="small-title">A LITTLE SOMETHING FOR MY ADI</p>
+    <h1>Since We Found Each Other</h1>
+    <p class="subtitle">Some beautiful things begin unexpectedly. ♡</p>
+
+    <div class="tree">
+      <div class="heart-tree" id="heartTree"></div>
+      <div class="trunk"></div>
+    </div>
+
+    <button class="letter-btn" onclick="openLetter()">
+      💌 Open my letter
+    </button>
+
+    <div class="music-player">
+      <button id="musicBtn" onclick="toggleMusic()">▶</button>
+      <div>
+        <strong>Hindi Ako Mawawala</strong>
+        <p>El Manu · Our song ♡</p>
+      </div>
+      <span>♫</span>
+    </div>
+
+    <audio id="music" src="music.mp3" loop></audio>
+
+    <p class="counter-title">Our story started...</p>
+
+    <div class="counter">
+      <div><strong id="days">0</strong><span>Days</span></div>
+      <div><strong id="hours">00</strong><span>Hours</span></div>
+      <div><strong id="minutes">00</strong><span>Minutes</span></div>
+      <div><strong id="seconds">00</strong><span>Seconds</span></div>
+    </div>
+
+    <p class="date">March 21, 2026 · The day we met</p>
+
+    <p class="note">
+      God was really on my side when He writes you for me. 💗
+    </p>
+  </main>
+
+  <div class="modal" id="letterModal">
+    <div class="letter">
+      <button class="close" onclick="closeLetter()">×</button>
+      <h2>To Adi ♡</h2>
+
+      <p>Hello Adi ko,</p>
+
+      <p>
+     I don't know exactly where this little story begin, and maybe that's what makes it beautiful. Honestly i don't really know what i did to deserve you. but this much i do "MAHAL KITA!" kaya gagawin ko lahat para maramdaman mo kung gaano ka kahalaga, sisiguraduhin kong aalagaan at pasasayahin kita. You mean so much to me more than a word explain, Adi hanga ako sayo, proud ako sayo, Ikaw yung blessing ko. pangako ko sayo na hinding hindi kana magiisa. 
+      </p>
+
+      <p>
+        Since March 21, 2026, getting to know you has become
+        one of those unexpected things I'm genuinely thankful for.
+        I appreciate our conversations, the little moments,
+        and the feelings we're learning to understand.
+      </p>
+
+      <p>
+        I'm not here to rush anything.
+        I just want you to know that I'm happy our paths crossed,
+        and I'm looking forward to whatever beautiful chapters
+        may come next.
+      </p>
+
+      <p class="signature">
+        With affection,<br>
+        Someone who's really glad he met you ♡
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
